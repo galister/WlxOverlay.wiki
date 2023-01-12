@@ -6,16 +6,18 @@
 
 The watch should be on your left🖊 hand by default.
 
-###### Top row: 
-Battery indicators (L/R: Controllers, T: Trackers)
+**Top row**: Battery indicators 
+  - L/R: Controllers, T: Trackers
   - Will not show Oculus / other non-SteamVR controllers.
-###### Middle row: 
-- Date and time, world clock🖊
-- Volume rocker🖊
-###### Bottom row: 
-Screens and keyboard
-  - Click to hide/show.
-  - If you misplaced a screen or the keyboard, long click its button (2s+) and release to reset.
+
+**Middle row**
+  - Date and time, world clock🖊
+  - Volume rocker🖊
+
+**Bottom row**
+  - Screens and keyboard
+    - Click to hide/show.
+    - If you misplaced a screen or the keyboard, long click its button (2s+) and release to reset.
 
 To **change brightness on all overlays**, aim the pointer over the watch and use joystick up/down.
 
