@@ -52,14 +52,6 @@ If you do end up making bindings for a controller type that's not yet supported,
 
 The default layout is my personal 60% layout, reflecting my real life setup. The layout can be changed via the `Resources/keyboard.yaml` file.
 
-The keyboard has 3 modes. The mode comes from the color of the pointer being pointed at the keyboard.
-
-If both pointers are on the keyboard, `primary_hand` takes precedence.
-
-- Blue - regular keyboard
-- Yellow - regular with shift
-- Purple - alternative (Fn) layout
-
 If you do end up making a layout, please submit it with a pull request, in order to so save others the trouble.
 
 ## Other Configuration
