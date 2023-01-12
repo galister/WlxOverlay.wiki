@@ -23,30 +23,7 @@ pacman -S libx11 libxcb libxtst
 
 Working directory should be the folder where the X11Overlay executable is located.
 
-# Advanced Topics
-
-## Building from Source
-
-The project uses the standard dotnet build pipeline.
-
-In addition to the dependencies above, you'll also need the dotnet-6.0 SDK installed.
-
-Note: [xshm-cap](https://github.com/galister/xshm-cap) binaries are included, but feel free to build your own!
-
-```
-git clone https://github.com/galister/X11Overlay.git
-cd X11Overlay
-dotnet build
-```
-
-Then, run with:
-
-```
-cd bin/debug/net6.0
-./X11Overlay
-```
-
-(Start SteamVR before running this.)
+# Customization Options
 
 ## SteamVR Bindings
 
@@ -70,3 +47,44 @@ If you can't bind the modifiers due to lack of buttons, see the `config.yaml` fo
 If you're left handed, set `primary_hand: Left` in `config.yaml`.
 
 If you do end up making bindings for a controller type that's not yet supported, please save the file using "Show Developer Output" or "Export Bindings to File" and make a pull request. Bindings on SteamVR Linux are a huge pain, let's save each other the hassle.
+
+## Custom Keyboard
+
+The default layout is my personal 60% layout, reflecting my real life setup. The layout can be changed via the `Resources/keyboard.yaml` file.
+
+The keyboard has 3 modes. The mode comes from the color of the pointer being pointed at the keyboard.
+
+If both pointers are on the keyboard, `primary_hand` takes precedence.
+
+- Blue - regular keyboard
+- Yellow - regular with shift
+- Purple - alternative (Fn) layout
+
+If you do end up making a layout, please submit it with a pull request, in order to so save others the trouble.
+
+## Other Configuration
+
+See the `Resources/config.yaml` for additional config options.
+
+# Building from Source
+
+The project uses the standard dotnet build pipeline.
+
+In addition to the dependencies above, you'll also need the dotnet-6.0 SDK installed.
+
+Note: [xshm-cap](https://github.com/galister/xshm-cap) binaries are included, but feel free to build your own!
+
+```
+git clone https://github.com/galister/X11Overlay.git
+cd X11Overlay
+dotnet build
+```
+
+Then, run with:
+
+```
+cd bin/debug/net6.0
+./X11Overlay
+```
+
+(Start SteamVR before running this.)
