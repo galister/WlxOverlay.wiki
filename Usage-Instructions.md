@@ -28,9 +28,11 @@ There are 3 modes, used extensively in many different ways, indicated by the col
 
 Clicking is done using the trigger🎮, while the modifier changes what happens on click.
 
+When clicking, the pointer will freeze in place for a short time🖊 in order to help with double clicks.
+
 # Handling Overlays
 
-**Show/hide** your last layout by double pressing B/Y🎮 on the left controller.
+**Show/hide** your last layout by double pressing B/Y🎮 on the left controller. By default it will show your primary screen🖊 and keyboard. 
 
 **Grab and move** using the grip🎮. While grabbing, joystick up/down🎮 to adjust near/far distance.
 
@@ -47,6 +49,8 @@ If both pointers are on the keyboard, right🖊 hand takes precedence.
 - Blue - regular keyboard layout
 - Orange - regular layout with shift
 - Purple - alternative (Fn) layout
+
+The keyboard is [fully customizable](https://github.com/galister/X11Overlay/wiki/Setup-Instructions#custom-keyboard)!
 
 # Enjoy
 
