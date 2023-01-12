@@ -9,10 +9,11 @@ The following libraries are required:
 - libxcb-shm.so
 - libxcb-xinerama.so
 - [xshm-cap](https://github.com/galister/xshm-cap) (compiled .so is included, but you can also build it from source)
+- xmodmap
 
 On Arch Linux:
 ```
-pacman -S libx11 libxcb libxtst
+pacman -S libx11 libxcb libxtst xorg-xmodmap
 ```
 
 # How to Run
