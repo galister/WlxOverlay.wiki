@@ -23,6 +23,10 @@ pacman -S libx11 libxcb libxtst
 
 Working directory should be the folder where the X11Overlay executable is located.
 
+## Trouble?
+
+See the [README](https://github.com/galister/X11Overlay/blob/master/README.md#known-issues) for known issues and their workarounds!
+
 # Customization Options
 
 ## SteamVR Bindings
