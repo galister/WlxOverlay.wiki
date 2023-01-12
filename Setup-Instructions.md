@@ -17,7 +17,7 @@ pacman -S libx11 libxcb libxtst
 
 # How to Run
 
-1. Unzip anywhere
+1. Uncompress anywhere
 2. Always start SteamVR first!
 3. Run `./X11Overlay`
 
