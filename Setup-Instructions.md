@@ -37,9 +37,9 @@ Instructions to create your own bindings:
 - `Click`: keyboard typing and clicking on the screen. set this to your triggers.
 - `Grip`: for moving overlays. 
   - Recommended: `Grip` input with pressure mode, pressure 70%. Release pressure 50%
-- `Pose`: set this to the controller tip. Nothing will work without this!
-- `Scroll`: set this to your joystick, and choose non-discrete mode
-- `ShowHide`: Show/hide the current set of overlays.
+- `Pose`: set this to the controller tip, if you have that option.
+- `Scroll`: set this to your joystick, and choose smooth mode
+- `ShowHide`: Show/hide the current layout.
   - Recommended: DoubleClick on B / Y on your non-dominant hand
 - `AltClick`: push-to-talk or arbitrary shell execute, optional. `config.yaml` to configure.
 - `ClickModifierRight`: bind this to a capacitive touch action, if able
