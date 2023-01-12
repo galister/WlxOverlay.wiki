@@ -1,6 +1,6 @@
 # Legend
-🖊 means that a feature is customizable in `Resources/config.yaml`
-🎮 means that a binding can be customized in SteamVR.
+- 🖊 means that a feature is customizable in `Resources/config.yaml`
+- 🎮 means that a binding can be customized in SteamVR.
 
 # Watch
 
