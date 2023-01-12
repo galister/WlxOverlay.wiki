@@ -51,7 +51,16 @@ If you can't bind the modifiers due to lack of buttons, see the `config.yaml` fo
 
 If you're left handed, set `primary_hand: Left` in `config.yaml`.
 
-If you do end up making bindings for a controller type that's not yet supported, please save the file using "Show Developer Output" or "Export Bindings to File" and make a pull request. Bindings on SteamVR Linux are a huge pain, let's save each other the hassle.
+### Creating your own Binding
+
+On Linux, the SteamVR bindings screen will freeze on you most of the time. 
+##### If you have access to Windows
+Do your binding on Windows, then choose `Export Bindings to File` and save that as `actions_binding_{controller-type}.json` in the X11Overlay folder. Then, add this json as a default binding for your controller type on the bottom of `actions.json`.
+
+##### If you do not have access to Windows
+Try getting an `actions_binding_xxx.json` file for your controller from another game and modify that for X11Overlay.
+
+If you do end up making bindings for a controller type that's not yet supported, please make a pull request or send me your json file some other way.
 
 ## Custom Keyboard
 
