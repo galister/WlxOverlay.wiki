@@ -1,0 +1,72 @@
+# Runtime Dependencies
+
+The following libraries are required:
+- libX11.so
+- libXtst.so
+- libxcb.so
+- libxcb-xfixes.so
+- libxcb-randr.so
+- libxcb-shm.so
+- libxcb-xinerama.so
+- [xshm-cap](https://github.com/galister/xshm-cap) (compiled .so is included, but you can also build it from source)
+
+On Arch Linux:
+```
+pacman -S libx11 libxcb libxtst
+```
+
+# How to Run
+
+1. Unzip anywhere
+2. Always start SteamVR first!
+3. Run `./X11Overlay`
+
+Working directory should be the folder where the X11Overlay executable is located.
+
+# Advanced Topics
+
+## Building from Source
+
+The project uses the standard dotnet build pipeline.
+
+In addition to the dependencies above, you'll also need the dotnet-6.0 SDK installed.
+
+Note: [xshm-cap](https://github.com/galister/xshm-cap) binaries are included, but feel free to build your own!
+
+```
+git clone https://github.com/galister/X11Overlay.git
+cd X11Overlay
+dotnet build
+```
+
+Then, run with:
+
+```
+cd bin/debug/net6.0
+./X11Overlay
+```
+
+(Start SteamVR before running this.)
+
+## SteamVR Bindings
+
+X11Overlay ships with bindings for Index and Oculus controllers. If you do have a different controller and need help with bindings, feel free to reach out.
+
+Instructions to create your own bindings:
+- `Click`: keyboard typing and clicking on the screen. set this to your triggers.
+- `Grip`: for moving overlays. 
+  - Recommended: `Grip` input with pressure mode, pressure 70%. Release pressure 50%
+- `Pose`: set this to the controller tip. Nothing will work without this!
+- `Scroll`: set this to your joystick, and choose non-discrete mode
+- `ShowHide`: Show/hide the current set of overlays.
+  - Recommended: DoubleClick on B / Y on your non-dominant hand
+- `AltClick`: push-to-talk or arbitrary shell execute, optional. `config.yaml` to configure.
+- `ClickModifierRight`: bind this to a capacitive touch action, if able
+- `ClickModifierMiddle`: bind this also to a capacitive touch action
+  - `ClickModifierRight` takes precedence, so this can be a button that you may accidentally touch while reaching for `ClickModifierRight`
+
+If you can't bind the modifiers due to lack of buttons, see the `config.yaml` for alternatives.
+
+If you're left handed, set `primary_hand: Left` in `config.yaml`.
+
+If you do end up making bindings for a controller type that's not yet supported, please save the file using "Show Developer Output" or "Export Bindings to File" and make a pull request. Bindings on SteamVR Linux are a huge pain, let's save each other the hassle.
