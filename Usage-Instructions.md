@@ -36,9 +36,9 @@ When clicking, the pointer will freeze in place for a short time🖊 in order to
 
 **Show/hide** your last layout by double pressing B/Y🎮 on the left controller. By default it will show your primary screen🖊 and keyboard. 
 
-**Grab and move** using the grip🎮. While grabbing, joystick up/down🎮 to adjust near/far distance.
+**Grab and move** using the grip🎮! While grabbing, joystick up/down🎮 to **move near/far**.
 
-To **resize overlays**, tilt your controller so that your palm faces upwards, until you get a purple laser. Then, use joystick up/down🎮 to resize.
+To **resize overlays**, tilt your controller so that your palm faces upwards, until you get a purple pointer. Then, use joystick up/down🎮 to resize.
 
 **Screen curvature** can be enabled by clicking on the grabbing hand while a screen is held. The screen will be forced upright while curved.
 
