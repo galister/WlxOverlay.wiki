@@ -38,7 +38,7 @@ When clicking, the pointer will freeze in place for a short time🖊 in order to
 
 **Grab and move** using the grip🎮! While grabbing, joystick up/down🎮 to **move near/far**.
 
-To **resize overlays**, tilt your controller so that your palm faces upwards, until you get a purple pointer. Then, use joystick up/down🎮 to resize.
+**Resize overlays**: while grabbing, tilt your controller so that your palm faces upwards, until you get a purple pointer. Then, use joystick up/down🎮 to resize.
 
 **Screen curvature** can be enabled by clicking on the grabbing hand while a screen is held. The screen will be forced upright while curved.
 
