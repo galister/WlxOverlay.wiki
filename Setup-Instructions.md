@@ -34,6 +34,8 @@ See the [README](https://github.com/galister/X11Overlay/blob/master/README.md#kn
 
 X11Overlay ships with bindings for Index and Oculus controllers. If you do have a different controller and need help with bindings, feel free to reach out.
 
+**Extra bindings can be found [here](https://github.com/galister/X11Overlay/tree/bindings)!**
+
 Instructions to create your own bindings:
 - `Click`: keyboard typing and clicking on the screen. set this to your triggers.
 - `Grip`: for moving overlays. 
