@@ -18,7 +18,10 @@ dotnet run
 # PlatformError: Wayland while using X11
 
 The error message will look like this:
-```Silk.NET.GLFW.GlfwException: GLFW Init failed, PlatformError: Wayland: Failed to connect to display```
+
+```
+Silk.NET.GLFW.GlfwException: GLFW Init failed, PlatformError: Wayland: Failed to connect to display
+```
 
 **Solution:**
 Your disto should provide separate packages for `glfw-wayland` and `glfw-x11`, which conflict. Simply install the X11 version over the Wayland one. (X11 one will work under XWayland as well).
