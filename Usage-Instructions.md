@@ -56,4 +56,5 @@ The keyboard is [fully customizable](https://github.com/galister/X11Overlay/wiki
 
 # Enjoy
 
-I hope X11Overlay proves an useful utility. Don't hesitate to reach out if you need help.
+I hope X11Overlay proves a useful utility. Don't hesitate to reach out if you need help.
+https://discord.gg/gHwJ2vwSWV
