@@ -23,7 +23,7 @@ Your Wayland compositor needs to implement the following protocols:
 - `zwlr_virtual_pointer_v1`
 - `zxdg_output_v1`
 
-#### Compositors known to work:
+#### Compositors known to work
 - mir-based compositors
 - wlroots-based compositors
 
