@@ -1,6 +1,6 @@
-# Runtime Dependencies
+# Requirements when using with the X Window System
 
-The following libraries are required:
+The following libraries are required when running on X11:
 - libX11.so
 - libXtst.so
 - libxcb.so
@@ -9,12 +9,23 @@ The following libraries are required:
 - libxcb-shm.so
 - libxcb-xinerama.so
 - [xshm-cap](https://github.com/galister/xshm-cap) (compiled .so is included, but you can also build it from source)
-- xmodmap
 
 On Arch Linux:
 ```
 pacman -S libx11 libxcb libxtst xorg-xmodmap
 ```
+
+# Requirements when using with Wayland
+
+Your Wayland compositor needs to implement the following protocols:
+- One of: `zwlr_screencopy_v1`, `zwlr_export_dmabuf_v1` (dmabuf WIP)
+- `zwp_virtual_keyboard_v1`
+- `zwlr_virtual_pointer_v1`
+- `zxdg_output_v1`
+
+#### Compositors known to work:
+- mir-based compositors
+- wlroots-based compositors
 
 # How to Run
 
