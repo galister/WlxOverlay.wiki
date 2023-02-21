@@ -12,7 +12,7 @@ The following libraries are required when running on X11:
 
 On Arch Linux:
 ```
-pacman -S libx11 libxcb libxtst xorg-xmodmap
+pacman -S libx11 libxcb libxtst
 ```
 
 # Requirements when using with Wayland
