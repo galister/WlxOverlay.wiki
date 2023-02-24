@@ -1,21 +1,4 @@
-# Requirements when using with the X Window System
-
-The following libraries are required when running on X11:
-- libX11.so
-- libXtst.so
-- libxcb.so
-- libxcb-xfixes.so
-- libxcb-randr.so
-- libxcb-shm.so
-- libxcb-xinerama.so
-- [xshm-cap](https://github.com/galister/xshm-cap) (compiled .so is included, but you can also build it from source)
-
-On Arch Linux:
-```
-pacman -S libx11 libxcb libxtst
-```
-
-# Requirements when using with Wayland
+# Wayland Requirements
 
 Your Wayland compositor needs to implement the following protocols:
 - One of: `zwlr_screencopy_v1`, `zwlr_export_dmabuf_v1` (dmabuf WIP)
@@ -25,23 +8,21 @@ If you're getting weird colors, set `screencopy_color_swap: true` in `config.yam
 
 # How to Run
 
-1. Uncompress anywhere
-2. Always start SteamVR first!
-3. Run `./X11Overlay`
-
-Working directory should be the folder where the X11Overlay executable is located.
+1. Download [release](https://github.com/galister/WlxOverlay/releases)
+2. `chmod +x WlxOverlay-*.AppImage`
+3. `./WlxOverlay-*.AppImage`
 
 ## Trouble?
 
-See the [README](https://github.com/galister/X11Overlay/blob/master/README.md#known-issues) for known issues and their workarounds!
+See the [README](https://github.com/galister/WlxOverlay/blob/master/README.md#known-issues) for known issues and their workarounds!
 
 # Customization Options
 
 ## SteamVR Bindings
 
-X11Overlay ships with bindings for Index and Oculus controllers. If you do have a different controller and need help with bindings, feel free to reach out.
+WlxOverlay ships with bindings for Index and Oculus controllers. If you do have a different controller and need help with bindings, feel free to reach out.
 
-**Extra bindings can be found [here](https://github.com/galister/X11Overlay/tree/bindings)!**
+**Extra bindings can be found [here](https://github.com/galister/WlxOverlay/tree/bindings)!**
 
 Instructions to create your own bindings:
 - `Click`: keyboard typing and clicking on the screen. set this to your triggers.
@@ -60,38 +41,73 @@ If you can't bind the modifiers due to lack of buttons, see the `config.yaml` fo
 
 If you're left handed, set `primary_hand: Left` in `config.yaml`.
 
-### Creating your own Binding
 
-On Linux, the SteamVR bindings screen will freeze on you most of the time. 
-##### If you have access to Windows
-Do your binding on Windows, then choose `Export Bindings to File` and save that as `actions_binding_{controller-type}.json` in the X11Overlay folder. Then, add this json as a default binding for your controller type on the bottom of `actions.json`.
 
-##### If you do not have access to Windows
-Try getting an `actions_binding_xxx.json` file for your controller from another game and modify that for X11Overlay.
+### Creating your own Bindings
 
-If you do end up making bindings for a controller type that's not yet supported, please make a pull request or send me your json file some other way.
+Pull the original bindings into your config folder:
+```
+mkdir -p ~/.config/wlxoverlay
+cd ~/.config/wlxoverlay
+wget https://github.com/galister/WlxOverlay/raw/master/Resources/actions.json
+wget https://github.com/galister/WlxOverlay/raw/master/Resources/actions_binding_knuckles.json
+wget https://github.com/galister/WlxOverlay/raw/master/Resources/actions_binding_oculus.json
+wget https://github.com/galister/WlxOverlay/raw/master/Resources/actions_binding_vive.json
+```
+Now you can edit the bindings file that corresponds to your controller. 
+
+Bindings from here will only be loaded if `actions.json` is also present in this folder. 
+
+If you need to add a new type of controller, don't forget to add it in the `default_bindings` section of `actions.json`.
 
 ## Custom Keyboard
 
-The default layout is my personal 60% layout, reflecting my real life setup. The layout can be changed via the `Resources/keyboard.yaml` file.
+The layout can be changed using a custom `keyboard.yaml` file:
+
+```
+mkdir -p ~/.config/wlxoverlay
+cd ~/.config/wlxoverlay
+wget https://github.com/galister/WlxOverlay/raw/master/Resources/keyboard.yaml
+```
+
+You are then free to edit this file.
 
 If you do end up making a layout, please submit it with a pull request, in order to so save others the trouble.
 
 ## Other Configuration
 
-See the `Resources/config.yaml` for additional config options.
+Grab yourself a copy of the config file if you need to change the configuration.
+
+```
+mkdir -p ~/.config/wlxoverlay
+cd ~/.config/wlxoverlay
+wget https://github.com/galister/WlxOverlay/raw/master/Resources/config.yaml
+```
 
 # Building from Source
 
-The project uses the standard dotnet build pipeline.
+The project uses the standard dotnet build pipeline, and will build without anything extra. There are runtime dependencies when running under X11, however.
+
+### X11 Dependencies
+
+The following libraries are required when running on X11:
+- libX11.so
+- libXtst.so
+- libxcb.so
+- libxcb-xfixes.so
+- libxcb-randr.so
+- libxcb-shm.so
+- libxcb-xinerama.so
+- [xshm-cap](https://github.com/galister/xshm-cap) (compiled .so is included, but you can also build it from source)
 
 In addition to the dependencies above, you'll also need the dotnet-6.0 SDK installed.
 
 Note: [xshm-cap](https://github.com/galister/xshm-cap) binaries are included, but feel free to build your own!
 
+### Building WlxOverlay
 ```
-git clone https://github.com/galister/X11Overlay.git
-cd X11Overlay
+git clone https://github.com/galister/WlxOverlay.git
+cd WlxOverlay
 dotnet build
 ```
 
@@ -99,7 +115,7 @@ Then, run with:
 
 ```
 cd bin/debug/net6.0
-./X11Overlay
+./WlxOverlay
 ```
 
 (Start SteamVR before running this.)
