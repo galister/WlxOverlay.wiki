@@ -1,4 +1,4 @@
-Welcome to the X11Overlay wiki!
+Welcome to the WlxOverlay wiki!
 
 [Setup Instructions](https://github.com/galister/X11Overlay/wiki/Setup-Instructions)
 
