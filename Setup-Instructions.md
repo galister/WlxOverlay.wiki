@@ -19,13 +19,9 @@ pacman -S libx11 libxcb libxtst
 
 Your Wayland compositor needs to implement the following protocols:
 - One of: `zwlr_screencopy_v1`, `zwlr_export_dmabuf_v1` (dmabuf WIP)
-- `zwp_virtual_keyboard_v1`
-- `zwlr_virtual_pointer_v1`
 - `zxdg_output_v1`
 
-#### Compositors known to work
-- mir-based compositors
-- wlroots-based compositors
+If you're getting weird colors, set `screencopy_color_swap: true` in `config.yaml`!
 
 # How to Run
 
