@@ -1,5 +1,5 @@
 # Legend
-- 🖊 means that a feature is customizable in `Resources/config.yaml`
+- 🖊 means that a feature is customizable in [`config.yaml`](https://github.com/galister/WlxOverlay/wiki/Setup-Instructions#other-configuration)
 - 🎮 means that a binding can be customized in SteamVR.
 
 # Watch
@@ -52,9 +52,9 @@ If both pointers are on the keyboard, right🖊 hand takes precedence.
 - Orange - regular layout with shift
 - Purple - alternative (Fn) layout
 
-The keyboard is [fully customizable](https://github.com/galister/X11Overlay/wiki/Setup-Instructions#custom-keyboard)!
+The keyboard is [fully customizable](https://github.com/galister/WlxOverlay/wiki/Setup-Instructions#custom-keyboard)!
 
 # Enjoy
 
-I hope X11Overlay proves a useful utility. Don't hesitate to reach out if you need help.
+I hope WlxOverlay proves a useful utility. Don't hesitate to reach out if you need help.
 https://discord.gg/gHwJ2vwSWV
