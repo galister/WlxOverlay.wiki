@@ -1,8 +1,10 @@
 # Wayland Requirements
 
 Your Wayland compositor needs to implement the following protocols:
-- One of: `zwlr_screencopy_v1`, `zwlr_export_dmabuf_v1` (dmabuf WIP)
+- One of: `zwlr_screencopy_v1`, `zwlr_export_dmabuf_v1`
 - `zxdg_output_v1`
+
+Capture via XDG Portal is early WIP.
 
 If you're getting weird colors, set `screencopy_color_swap: true` in `config.yaml`!
 
