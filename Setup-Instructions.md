@@ -16,6 +16,11 @@ If you're getting weird colors, set `screencopy_color_swap: true` in `config.yam
 
 ## Trouble?
 
+**If you get `ioctl returned -1` on startup**, ensure your user has access to uinput.
+
+This is usually as simple as adding yourself to the input group and then rebooting:
+`sudo usermod -a -G input $USER`
+
 See the [README](https://github.com/galister/WlxOverlay/blob/master/README.md#known-issues) for known issues and their workarounds!
 
 # Customization Options
