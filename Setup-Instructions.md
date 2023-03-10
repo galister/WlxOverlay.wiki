@@ -104,7 +104,8 @@ Depending on the platform you'll be using WlxOverlay on, you will need different
  - Mir: no extra dependencies
  - KWin: wlxpw
  - Mutter: wlxpw
- - X11: wlxshm 
+ - Weston: wlxpw
+ - X11: wlxshm
 
 ### wlxpw dependencies
 - libpipewire-0.3
