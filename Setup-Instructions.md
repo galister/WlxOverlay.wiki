@@ -99,9 +99,9 @@ WlxOverlay has 2 optional [native components](https://github.com/galister/WlxOve
 
 Both of these will attempt to build upon `dotnet build` via the `prebuild.sh` script. If you are missing dependencies, the build process will continue with a warning, and the given capture methods will not be supported at runtime. You may also build these manually and copy the resulting .so files next to the main WlxOverlay executable.
 
-Depending on the platform you'll be using WlxOverlay on, you will need different dependencies:
- - wlroots: no extra dependencies
- - Mir: no extra dependencies
+Depending on the platform you'll be using WlxOverlay on, you will need different components:
+ - wlroots: none necessary
+ - Mir: none necessary
  - KWin: wlxpw
  - Mutter: wlxpw
  - Weston: wlxpw
