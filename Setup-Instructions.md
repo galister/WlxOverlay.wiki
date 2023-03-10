@@ -112,7 +112,6 @@ Depending on the platform you'll be using WlxOverlay on, you will need different
 - libspa-0.2
 
 ### wlxshm dependencies
-- libX11
 - libxcb
 - libxcb-randr
 - libxcb-shm
