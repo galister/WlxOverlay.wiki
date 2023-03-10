@@ -93,23 +93,31 @@ wget https://github.com/galister/WlxOverlay/raw/master/Resources/config.yaml
 
 # Building from Source
 
-The project uses the standard dotnet build pipeline, and will build without anything extra. There are runtime dependencies when running under X11, however.
+WlxOverlay has 2 [native components](https://github.com/galister/WlxOverlay/tree/master/lib):
+ - wlxshm for X11 capture
+ - wlxpw for Pipewire capture
 
-### X11 Dependencies
+Both of these will attempt to build upon `dotnet build` via the `prebuild.sh` script. If you are missing dependencies, the build process will continue with a warning, and the given capture methods will not be supported at runtime.
 
-The following libraries are required when running on X11:
-- libX11.so
-- libXtst.so
-- libxcb.so
-- libxcb-xfixes.so
-- libxcb-randr.so
-- libxcb-shm.so
-- libxcb-xinerama.so
-- [xshm-cap](https://github.com/galister/xshm-cap) (compiled .so is included, but you can also build it from source)
+Depending on the platform you'll be using WlxOverlay on, you will need different dependencies:
+ - wlroots: no extra dependencies
+ - Mir: no extra dependencies
+ - KWin: wlxpw
+ - Mutter: wlxpw
+ - X11: wlxshm 
 
-In addition to the dependencies above, you'll also need the dotnet-6.0 SDK installed.
+### wlxpw dependencies
+- libpipewire-0.3
+- libspa-0.2
 
-Note: [xshm-cap](https://github.com/galister/xshm-cap) binaries are included, but feel free to build your own!
+### wlxshm dependencies
+- libX11
+- libxcb
+- libxcb-randr
+- libxcb-shm
+- libxcb-xinerama
+
+In addition to the dependencies above, you'll also need the dotnet-6.0 SDK installed
 
 ### Building WlxOverlay
 ```
