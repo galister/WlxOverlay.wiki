@@ -93,7 +93,7 @@ wget https://github.com/galister/WlxOverlay/raw/master/Resources/config.yaml
 
 # Building from Source
 
-WlxOverlay has 2 [native components](https://github.com/galister/WlxOverlay/tree/master/lib):
+WlxOverlay has 2 optional [native components](https://github.com/galister/WlxOverlay/tree/master/lib):
  - wlxshm for X11 capture
  - wlxpw for Pipewire capture
 
