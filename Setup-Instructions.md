@@ -123,6 +123,7 @@ In addition to the dependencies above, you'll also need the dotnet-6.0 SDK insta
 ```
 git clone https://github.com/galister/WlxOverlay.git
 cd WlxOverlay
+./prebuild.sh
 dotnet build
 ```
 
