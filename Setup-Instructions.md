@@ -25,6 +25,18 @@ See the [README](https://github.com/galister/WlxOverlay/blob/master/README.md#kn
 
 # Customization Options
 
+## Custom Configuration using `config.yaml`
+
+Grab yourself a copy of the config file:
+
+```
+mkdir -p ~/.config/wlxoverlay
+cd ~/.config/wlxoverlay
+wget https://github.com/galister/WlxOverlay/raw/master/Resources/config.yaml
+```
+
+The config file is self-documenting, so give it a peek and you'll surely find what you're looking for!
+
 ## SteamVR Bindings
 
 WlxOverlay ships with bindings for Index and Oculus controllers. If you do have a different controller and need help with bindings, feel free to reach out.
@@ -47,8 +59,6 @@ Instructions to create your own bindings:
 If you can't bind the modifiers due to lack of buttons, see the `config.yaml` for alternatives.
 
 If you're left handed, set `primary_hand: Left` in `config.yaml`.
-
-
 
 ### Creating your own Bindings
 
@@ -81,16 +91,6 @@ You are then free to edit this file.
 
 If you do end up making a layout, please submit it with a pull request, in order to so save others the trouble.
 
-## Other Configuration
-
-Grab yourself a copy of the config file if you need to change the configuration.
-
-```
-mkdir -p ~/.config/wlxoverlay
-cd ~/.config/wlxoverlay
-wget https://github.com/galister/WlxOverlay/raw/master/Resources/config.yaml
-```
-
 # Building from Source
 
 WlxOverlay has 2 optional [native components](https://github.com/galister/WlxOverlay/tree/master/lib):
@@ -117,7 +117,7 @@ Depending on the platform you'll be using WlxOverlay on, you will need different
 - libxcb-shm
 - libxcb-xinerama
 
-In addition to the dependencies above, you'll also need the dotnet-6.0 SDK installed
+In addition to the dependencies above, you'll also need the dotnet-6.0 SDK (or later?) installed
 
 ### Building WlxOverlay
 ```
@@ -135,3 +135,5 @@ cd bin/debug/net6.0
 ```
 
 (Start SteamVR before running this.)
+
+After running once, the app will be registered to auto-start with SteamVR. You can disable this in the SteamVR startup settings.
