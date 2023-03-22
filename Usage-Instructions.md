@@ -1,5 +1,5 @@
 # Legend
-- 🖊 means that a feature is customizable in [`config.yaml`](https://github.com/galister/WlxOverlay/wiki/Setup-Instructions#other-configuration)
+- 🖊 means that a feature is customizable in [`config.yaml`](https://github.com/galister/WlxOverlay/wiki/Setup-Instructions#custom-configuration-using-configyaml)
 - 🎮 means that a binding can be customized in SteamVR.
 
 # Watch
