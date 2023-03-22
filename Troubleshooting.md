@@ -2,11 +2,11 @@
 
 I have heard of a single case when no matter what we've tried the lasers wouldn't show.
 
-If you run into this, try enabling the `fallback_cursors` option in the `config.yaml`. 
+If you run into this, try enabling the `fallback_cursors` option in the [`config.yaml`](https://github.com/galister/WlxOverlay/wiki/Setup-Instructions#custom-configuration-using-configyaml). 
 
 Also please reach out as I want to know more about this issue. (Discord link below)
 
-# PlatformError: Wayland while using X11
+# PlatformError
 
 The error message will look like this:
 
@@ -15,10 +15,24 @@ Silk.NET.GLFW.GlfwException: GLFW Init failed, PlatformError: Wayland: Failed to
 ```
 
 **Solution:**
-Your distro should provide separate packages for `glfw-wayland` and `glfw-x11`, which conflict. Simply install the X11 version over the Wayland one. (X11 one will work under XWayland as well).
+Your distro should provide separate packages for `glfw-wayland` and `glfw-x11`, which conflict. 
 
-**On Arch-based distros:**
-`pacman -S glfw-x11`
+Make sure that you're using the X11 package when running under X11 and the Wayland package when running under Wayland. 
+
+WlxOverlay needs to interface with your Wayland compositor directly, and attempts to run it via XWayland will result in black screens.
+
+# Wayland: Screens are black
+
+Verify you're not running under XWayland
+
+**Method 1:** Check the screen names on your watch.
+- `Scr 1`, `Scr 2`, etc -> Xorg screens (XWayland)
+- `Default` or anything with capital letters -> Wayland
+
+
+**Method 2:** Look for `Wayland detected.` in the logs
+
+If you're running Steam or SteamVR using overridden environment variables, make sure that you do not touch `WAYLAND_DISPLAY`. WlxOverlay needs this to identify your Wayland socket.
 
 # Discord Server
 
