@@ -34,6 +34,14 @@ Verify you're not running under XWayland
 
 If you're running Steam or SteamVR using overridden environment variables, make sure that you do not touch `WAYLAND_DISPLAY`. WlxOverlay needs this to identify your Wayland socket.
 
+# "BadAlloc on eglCreateImage"
+
+Happens when using PipeWire GPU capture.
+
+Try switching to software capture by setting `wayland_capture: pw-fallback` in your [`config.yaml`](https://github.com/galister/WlxOverlay/wiki/Setup-Instructions#custom-configuration-using-configyaml).
+
+Also please provide us logs and info of your desktop environment on Discord or in a ticket, so that we can look into it.
+
 # Discord Server
 
 Hop on to this [Discord Server](https://discord.gg/gHwJ2vwSWV) and poke me if you need more help.
