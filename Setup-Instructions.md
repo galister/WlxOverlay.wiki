@@ -97,7 +97,7 @@ WlxOverlay has 2 optional [native components](https://github.com/galister/WlxOve
  - wlxshm for X11 capture
  - wlxpw for Pipewire capture
 
-Both of these will attempt to build upon `dotnet build` via the `prebuild.sh` script. If you are missing dependencies, the build process will continue with a warning, and the given capture methods will not be supported at runtime. You may also build these manually and copy the resulting .so files next to the main WlxOverlay executable.
+Both of these are built via the `prebuild.sh` script. If either of these libraries are not present when `dotnet build` is ran, the given capture methods will not be supported at runtime. You may also build these manually and copy the resulting .so files next to the main WlxOverlay executable.
 
 Depending on the platform you'll be using WlxOverlay on, you will need different components:
  - wlroots: none necessary
