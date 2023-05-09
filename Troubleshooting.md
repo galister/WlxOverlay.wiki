@@ -32,8 +32,6 @@ Verify you're not running under XWayland
 
 **Method 2:** Look for `Wayland detected.` in the logs
 
-If you're running Steam or SteamVR using overridden environment variables, make sure that you do not touch `WAYLAND_DISPLAY`. WlxOverlay needs this to identify your Wayland socket.
-
 # "BadAlloc on eglCreateImage"
 
 Happens when using PipeWire GPU capture.
