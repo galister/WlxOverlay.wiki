@@ -1,3 +1,14 @@
+# `ioctl returned -1` on startup
+
+Ensure that your user has access to **uinput**.
+
+This is usually as simple as adding yourself to the input group: 
+```
+sudo usermod -a -G input $USER
+```
+
+You will likely need to reboot or restart your desktop session.
+
 # Lasers are not visible
 
 I have heard of a single case when no matter what we've tried the lasers wouldn't show.
