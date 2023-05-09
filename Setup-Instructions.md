@@ -12,7 +12,7 @@ If you're getting weird colors, set `screencopy_color_swap: true` in `config.yam
 
 1. Download [release](https://github.com/galister/WlxOverlay/releases)
 2. `chmod +x WlxOverlay-*.AppImage`
-3. `./WlxOverlay-*.AppImage`
+3. With SteamVR running: `./WlxOverlay-*.AppImage`
 
 ## Trouble?
 
