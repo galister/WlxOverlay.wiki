@@ -6,10 +6,7 @@
 
 ## Trouble?
 
-**If you get `ioctl returned -1` on startup**, ensure your user has access to uinput.
-
-This is usually as simple as adding yourself to the input group and then rebooting:
-`sudo usermod -a -G input $USER`
+Look here for frequently encountered issues: [Troubleshooting](https://github.com/galister/WlxOverlay/wiki/Troubleshooting)
 
 See the [README](https://github.com/galister/WlxOverlay/blob/master/README.md#known-issues) for known issues and their workarounds!
 
