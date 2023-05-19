@@ -1,3 +1,11 @@
+# `Failed to connect to wayland display server` when on X11
+
+Because some SteamVR versions only work with WAYLAND_DISPLAY unset, WlxOverlay doesn't rely on WAYLAND_DISPLAY. 
+
+Instead, it will try and discover the wayland socket itself at `$XDG_RUNTIME_DIR/wayland-*`
+
+Some desktop environments are known not to clear this wayland socket after switching wayland -> X11 without a reboot. In these cases, it's ok to remove this file.
+
 # `ioctl returned -1` on startup
 
 Ensure that your user has access to **uinput**.
