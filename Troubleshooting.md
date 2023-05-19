@@ -1,6 +1,6 @@
 # `Failed to connect to wayland display server` when on X11
 
-Because some SteamVR versions only work with WAYLAND_DISPLAY unset, WlxOverlay doesn't rely on WAYLAND_DISPLAY. 
+Because some SteamVR versions only work with `WAYLAND_DISPLAY` unset, WlxOverlay doesn't rely on `WAYLAND_DISPLAY`.
 
 Instead, it will try and discover the wayland socket itself at `$XDG_RUNTIME_DIR/wayland-*`
 
