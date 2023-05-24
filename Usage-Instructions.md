@@ -54,6 +54,57 @@ If both pointers are on the keyboard, right🖊 hand takes precedence.
 
 The keyboard is [fully customizable](https://github.com/galister/WlxOverlay/wiki/Setup-Instructions#custom-keyboard)!
 
+# Advanced Features
+
+## Playspace Mover
+WlxOverlay comes with a playspace mover for all your space dragging pleasure.
+
+In order to use it, you will need to bind the `spacedrag` binding in SteamVR.
+
+If you're having trouble with the SteamVR Bindings screen freezing, try [this patch](https://gist.github.com/Meister1593/b574b399d85770abc2368f4d5af9df42).
+
+It is expected that the movement is jittery and not completely smooth. This is a limitation of SteamVR on Linux.
+
+## Floor Fix
+
+Used to quickly set the floor height. Upon clicking, you will have 5 seconds to place either one of your controllers on the floor.
+
+## Colors
+
+Used to adjust the brightness across all of SteamVR. You may also modify the colors in case you want a warmer image for night, or whatever your eyeballs crave.
+
+## Strokes
+
+Used to draw lines in your playspace to save for later. Can be used for marking boundaries, furniture, etc. Especially useful for headsets that do not support stage tracking, like the Pico.
+
+#### Creating a new polygon
+- Click `New Polygon`
+- The white dot in front of your right hand is your cursor that your draw with.
+- Click with the right trigger once, to start your polygon.
+- Click right trigger to add segments to the polygon. The height axis is locked unless you hold B/Y.
+- When done drawing, click `Finish` on the watch. This will connect the last point to the first point to form a closed polygon.
+
+You may create any number of polygons, but there's a global limit of 128 overlays in SteamVR, with each line segment being its own overlay.
+
+#### Reference points
+Saving and loading is done using two reference points. These are points in your real life room that you don't expect to change over time.
+
+You will be placing your controllers at each of the reference points when loading or saving the layout.
+
+It's important that you place the controllers in the same exact spot every time. Rotation of the controllers do not matter.
+
+The controllers cannot be swapped. Left goes in the same spot every time, and right goes in the same spot every time.
+
+The points should be at least 1 meter or 3 feet apart for adequate precision. The further away, the better.
+
+Examples of good reference points:
+- cracks in your couch
+- edges of a table or other furniture
+- inside edges of a shelf
+
+#### Saving/Loading your layout
+Click `Save` or `Load`. You will have 10 seconds to place your controllers in their reference positions.
+
 # Enjoy
 
 I hope WlxOverlay proves a useful utility. Don't hesitate to reach out if you need help.
