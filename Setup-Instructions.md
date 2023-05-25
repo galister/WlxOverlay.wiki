@@ -4,6 +4,8 @@
 2. `chmod +x WlxOverlay-*.AppImage`
 3. With SteamVR running: `./WlxOverlay-*.AppImage`
 
+After running once, the app will be registered to auto-start with SteamVR. You can disable this in the SteamVR startup settings or in `config.yaml` (see below).
+
 ## Trouble?
 
 Look here for frequently encountered issues: [Troubleshooting](https://github.com/galister/WlxOverlay/wiki/Troubleshooting)
@@ -122,5 +124,3 @@ cd bin/debug/net6.0
 ```
 
 (Start SteamVR before running this.)
-
-After running once, the app will be registered to auto-start with SteamVR. You can disable this in the SteamVR startup settings.
