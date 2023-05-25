@@ -64,7 +64,7 @@ Verify you're not running under XWayland
 
 **Method 2:** Look for `Wayland detected.` in the logs
 
-# "BadAlloc on eglCreateImage"
+# `BadAlloc on eglCreateImage`
 
 Happens when using PipeWire GPU capture.
 
