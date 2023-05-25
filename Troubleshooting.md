@@ -1,3 +1,16 @@
+# `SocketException (98): Address already in use`
+
+You may have started WlxOverlay while it's already running somewhere else.
+
+Remember; WlxOverlay will be started by SteamVR automatically!
+
+To check what's using the port: `lsof -i :42069`
+
+If you need to run WlxOverlay by hand (to see logs, etc), clean up any running instances first:
+```bash
+pkill -f WlxOverlay
+```
+
 # `Failed to connect to wayland display server` when on X11
 
 Because some SteamVR versions only work with `WAYLAND_DISPLAY` unset, WlxOverlay doesn't rely on `WAYLAND_DISPLAY`.
