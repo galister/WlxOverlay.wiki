@@ -38,7 +38,7 @@ If you run into this, try enabling the `fallback_cursors` option in the [`config
 
 Also please reach out as I want to know more about this issue. (Discord link below)
 
-# PlatformError
+# `GLFW Init failed, PlatformError`
 
 The error message will look like this:
 
