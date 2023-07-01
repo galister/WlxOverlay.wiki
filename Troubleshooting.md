@@ -59,7 +59,7 @@ Verify you're not running under XWayland
 
 **Method 1:** Check the screen names on your watch.
 - `Scr 1`, `Scr 2`, etc -> Xorg screens (XWayland)
-- `Default` or anything with capital letters -> Wayland
+- `Default`, `DP-2`, `HDMI-1`, anything else with capital letters -> Wayland
 
 
 **Method 2:** Look for `Wayland detected.` in the logs
