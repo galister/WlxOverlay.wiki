@@ -64,6 +64,8 @@ Verify you're not running under XWayland
 
 **Method 2:** Look for `Wayland detected.` in the logs
 
+If you're sure that you're not on XWayland, the capture might have issues. Try switching to software capture by setting `wayland_capture: pw-fallback` in your [`config.yaml`](https://github.com/galister/WlxOverlay/wiki/Setup-Instructions#custom-configuration-using-configyaml).
+
 # `BadAlloc on eglCreateImage`
 
 Happens when using PipeWire GPU capture.
