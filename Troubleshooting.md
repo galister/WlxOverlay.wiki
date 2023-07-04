@@ -1,3 +1,12 @@
+# PipeWire: I selected the screens in the wrong order and now the mouse is mixed up
+
+Sadly, PipeWire doesn't expose the position of the selected screen, nor the logical size. Due to this, we have to get these from Wayland. There's no correlation between the Wayland info and the PipeWire info of each screen, so the best we can do is ask the user to select them in order.
+
+If you made a mistake, just delete your tokens and then re-launch WlxOverlay.
+```bash
+rm ~/.config/wlxoverlay/*.token
+```
+
 # `SocketException (98): Address already in use`
 
 You may have started WlxOverlay while it's already running somewhere else.
