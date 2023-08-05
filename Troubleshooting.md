@@ -1,6 +1,6 @@
 # EVROverlayError: InvalidTexture
 
-This is a shortcoming in the closed Nvidia driver. Consider using the open kernel driver instead. (Not Nouveau!)
+This is due to a shortcoming in the closed Nvidia driver. Consider using the open kernel driver instead. (Not Nouveau!)
 
 Ubuntu: `nvidia-dkms-535-open` (version may vary)
 
