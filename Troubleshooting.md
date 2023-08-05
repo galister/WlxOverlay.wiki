@@ -1,11 +1,3 @@
-# EVROverlayError: InvalidTexture
-
-This is due to a shortcoming in the closed Nvidia driver. Consider using the open kernel driver instead. (Not Nouveau!)
-
-Ubuntu: `nvidia-dkms-535-open` (version may vary)
-
-Arch: `nvidia-open-dkms`
-
 # PipeWire: Mouse is moving on the wrong screen
 
 This is because the screens were selected in the wrong order.
