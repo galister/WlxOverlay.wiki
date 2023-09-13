@@ -13,6 +13,10 @@ When the screen share popups are shown, you should see a desktop notification ab
 
 Sadly, PipeWire doesn't expose the position of the selected screen, nor the logical size. Due to this, we have to get these from Wayland. There's no correlation between the Wayland info and the PipeWire info of each screen, so the best we can do is ask the user to select them in order.
 
+# `EVROverlayError: InvalidTexture`
+
+See the `egl` issue below.
+
 # `egl: failed to create dri2 screen`
 
 This is a frequent issue when using NVidia. Seemingly it's trying to load the Mesa implementation of EGL over NVidia's.
