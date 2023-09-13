@@ -23,7 +23,7 @@ Try setting:
 
 **Warning**: Do not set this globally, as it will break Flatpak apps. If you have other EGL apps that need this, and you don't want to do it per app, I recommend moving `/usr/share/glvnd/egl_vendor.d/50-mesa.json` out from that folder.
 
-# `Could not initialize overlay: KeyInUse (KeyInUse)`
+# `Could not initialize overlay: KeyInUse`
 
 See the one `SocketException` one below.
 
