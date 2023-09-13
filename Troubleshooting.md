@@ -15,7 +15,7 @@ Sadly, PipeWire doesn't expose the position of the selected screen, nor the logi
 
 # `EVROverlayError: InvalidTexture`
 
-See the `egl` issue below.
+You will likely see a `egl: failed to create dri2 screen` if you scroll up. In that case, see the issue below.
 
 # `egl: failed to create dri2 screen`
 
