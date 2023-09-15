@@ -107,6 +107,12 @@ Try switching to software capture by setting `wayland_capture: pw-fallback` in y
 
 Also please provide us logs and info of your desktop environment on Discord or in a ticket, so that we can look into it.
 
+# Video panel on watch does nothing
+
+The video panel buttons simply change the `HmdDisplayColorGain*_Float` settings in SteamVR.
+
+If there is no effect on your system then it's likely due to your headset driver not supporting this setting.
+
 # Reaching out
 
 Hop on to this [Discord Server](https://discord.gg/gHwJ2vwSWV) and poke me if you need more help.
