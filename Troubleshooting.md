@@ -44,6 +44,10 @@ If you need to run WlxOverlay by hand (to see logs, etc), clean up any running i
 pkill -f WlxOverlay
 ```
 
+# `EGL_NO_DISPLAY` on wayland
+
+See the issue below.
+
 # `Failed to connect to wayland display server` when on X11
 
 Because some SteamVR versions only work with `WAYLAND_DISPLAY` unset, WlxOverlay doesn't rely on `WAYLAND_DISPLAY`.
