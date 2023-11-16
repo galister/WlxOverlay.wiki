@@ -29,7 +29,7 @@ Try setting:
 
 # `Could not initialize overlay: KeyInUse`
 
-See the one `SocketException` one below.
+See the `SocketException` below.
 
 # `SocketException (98): Address already in use`
 
