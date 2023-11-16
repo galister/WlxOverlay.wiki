@@ -44,10 +44,6 @@ If you need to run WlxOverlay by hand (to see logs, etc), clean up any running i
 pkill -f WlxOverlay
 ```
 
-# `EGL_NO_DISPLAY` on wayland
-
-See the issue below.
-
 # `Failed to connect to wayland display server` when on X11
 
 Because some SteamVR versions only work with `WAYLAND_DISPLAY` unset, WlxOverlay doesn't rely on `WAYLAND_DISPLAY`.
@@ -74,6 +70,10 @@ I have heard of a single case when no matter what we've tried the lasers wouldn'
 If you run into this, try enabling the `fallback_cursors` option in the [`config.yaml`](https://github.com/galister/WlxOverlay/wiki/Setup-Instructions#custom-configuration-using-configyaml). 
 
 Also please reach out as I want to know more about this issue. (Discord link below)
+
+# `EGL_NO_DISPLAY` on wayland
+
+See the GLFW issue below.
 
 # `GLFW Init failed, PlatformError`
 
